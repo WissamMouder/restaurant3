@@ -1,0 +1,316 @@
+
+
+body{
+    background:#f5f5f5;
+    margin:0;
+    padding:0;
+    font-family:Arial;
+}
+
+nav{
+    background:#0f172a;
+    color:white;
+    display:flex;
+    justify-content:space-between;
+    align-items:flex-end;
+    padding:20px 60px;
+}
+
+nav ul{
+    display:flex;
+    gap:30px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+}
+
+nav button,
+.texte button{
+    background:#7cc242;
+    color:white;
+    border: 10px;;
+    padding:12px 25px;
+    border-radius:8px;
+}
+.logo img{
+    width:60px;
+    height:60px;
+    object-fit:cover;
+    border-radius: 20px;
+}
+.hero,
+.apropos{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:60px;
+    gap:40px;
+}
+
+.texte{
+    width:50%;
+}
+
+.texte h1{
+    font-size:50px;
+    margin-bottom:20px;
+}
+
+.texte h2{
+    font-size:40px;
+    margin-bottom:20px;
+}
+
+.texte p{
+    font-size:18px;
+    margin-bottom:20px;
+    line-height:1.7;
+}
+
+.image{
+    width:50%;
+}
+
+.image img{
+    width:100%;
+    border-radius:15px;
+}
+
+.contact{
+    width:90%;
+    max-width:1200px;
+    margin:60px auto;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:50px;
+}
+
+.contact-info{
+    width:40%;
+    color:white;
+}
+
+.contact-info h1{
+    font-size:55px;
+    margin-bottom:30px;
+    color:#f4c27a;
+}
+
+.contact-info p{
+    font-size:20px;
+    margin-bottom:20px;
+    line-height:1.8;
+}
+
+/* Formulaire */
+
+.contact-form{
+    width:50%;
+}
+
+.contact-form form{
+    background:white;
+    padding:40px;
+    border-radius:20px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.3);
+}
+
+.contact-form input,
+.contact-form textarea{
+    width:100%;
+    padding:15px;
+    margin-bottom:20px;
+
+    border:1px solid #ddd;
+    border-radius:10px;
+
+    font-size:16px;
+}
+
+
+
+.contact-form button{
+    width:100%;
+    padding:15px;
+
+    border:none;
+    border-radius:10px;
+
+    background:linear-gradient(
+        45deg,
+        #f59e0b,
+        #f97316
+    );
+
+    color:rgb(0, 0, 0);
+    font-size:18px;
+    font-weight:bold;
+
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.contact-form button:hover{
+    transform:translateY(-3px);
+}
+.contact{
+    display:flex;
+    justify-content:center;
+    padding:80px 20px;
+}
+
+.contact-info{
+    width:600px;
+    background:white;
+
+    padding:40px;
+
+    border-radius:20px;
+
+    box-shadow:0 10px 30px rgba(0,0,0,0.2);
+
+    text-align:center;
+}
+
+.contact-info h1{
+    font-size:45px;
+    color:#d2691e;
+
+    margin-bottom:30px;
+}
+
+.contact-info p{
+    font-size:22px;
+
+    color:#444;
+
+    margin:20px 0;
+
+    padding:15px;
+
+    background:#fff8f0;
+
+    border-left:5px solid #f59e0b;
+
+    border-radius:10px;
+}
+
+.services{
+    padding:60px 8%;
+}
+
+.services h1{
+    text-align:center;
+    font-size:60px;
+    color:#8b4513;
+    margin-bottom:50px;
+}
+
+.services h2{
+    color:#d2691e;
+    font-size:35px;
+    margin:50px 0 25px;
+    padding-left:15px;
+    border-left:6px solid #d2691e;
+}
+
+/* Cartes */
+
+.services-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:25px;
+}
+
+.service-card{
+    background:rgb(0, 235, 59);
+    border-radius:20px;
+    padding:30px;
+    text-align:center;
+
+    box-shadow:0 5px 20px rgba(0,0,0,0.1);
+
+    transition:0.4s;
+}
+
+.service-card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 15px 30px rgba(0,0,0,0.2);
+}
+
+.icon{
+    font-size:60px;
+    margin-bottom:15px;
+}
+
+.service-card h3{
+    color:#333;
+    margin-bottom:10px;
+    font-size:24px;
+}
+
+.service-card p{
+    color:#666;
+    line-height:1.6;
+    margin-bottom:15px;
+}
+
+.service-card strong{
+    display:block;
+    color:#e76f51;
+    font-size:24px;
+    margin-bottom:20px;
+}
+
+/* Bouton */
+
+.commander-btn{
+    background:linear-gradient(
+        45deg,
+        #f59e0b,
+        #f97316
+    );
+
+    color:white;
+    border:none;
+    padding:12px 25px;
+    border-radius:30px;
+    cursor:pointer;
+    font-size:16px;
+    font-weight:bold;
+
+    transition:0.3s;
+}
+
+.commander-btn:hover{
+    transform:scale(1.05);
+}
+
+/* Responsive */
+
+@media(max-width:900px){
+
+    nav{
+        flex-direction:column;
+        gap:20px;
+        padding:20px;
+    }
+
+    nav ul{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    .services h1{
+        font-size:40px;
+    }
+
+    .services h2{
+        font-size:28px;
+    }
+}
+
